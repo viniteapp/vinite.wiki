@@ -6,3 +6,4 @@ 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
 Public key:
 michaelquan@macmini vinite % cat ~/.ssh/id_ed25519.pub
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPC4pbOoETEatMuOure8aGTMgAXGhJsnkFEEcpKk8UaI micquan@gmail.com
+When prompted for a passphrase, it is, enter a secure passphrase
